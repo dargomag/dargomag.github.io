@@ -299,11 +299,11 @@ input[disabled], select[disabled] {
             <option value="5">Зоология</option>
             <option value="6">Антропология</option>
             <option value="7">История</option>
-            <option value="8">Психология</option>
+            <option value="8">Социология</option>
             <option value="9">Экология</option>
             <option value="10">Культура</option>
-            <option value="11">Поэзия</option>
-            <option value="12">Музыка</option>
+            <option value="11">Психология</option>
+            <option value="12">Искусство</option>
           </select>
         </div>
         <div class="conv-field-group f-year">
