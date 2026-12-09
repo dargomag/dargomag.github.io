@@ -186,9 +186,9 @@ body {
 </style>
 
 <div class="nav">
-  <a href="https://dargomag.github.io/calendar/zoology.html">← Зоология</a>
+  <a href="https://dargomag.github.io/calendar/05zoology.html">← Зоология</a>
   <span class="nav-center"><a href="https://dargomag.github.io/calendar/">Календарь Дарго</a></span>
-  <a href="https://dargomag.github.io/calendar/history.html">История →</a>
+  <a href="https://dargomag.github.io/calendar/07history.html">История →</a>
 </div>
 
 <div class="page-header">
