@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Музыка — двенадцатый месяц календаря Дарго"
+title: "Искусство — двенадцатый месяц календаря Дарго"
 ---
 
 <style>
@@ -186,14 +186,14 @@ body {
 </style>
 
 <div class="nav">
-  <a href="https://dargomag.github.io/calendar/poetry.html">← Поэзия</a>
+  <a href="https://dargomag.github.io/calendar/poetry.html">← Психология</a>
   <span class="nav-center"><a href="https://dargomag.github.io/calendar/">Календарь Дарго</a></span>
   <a href="https://dargomag.github.io/calendar/">Нулевой день →</a>
 </div>
 
 <div class="page-header">
   <div class="calendar-title">Календарь Дарго</div>
-  <div class="month-title">Музыка — двенадцатый месяц календаря</div>
+  <div class="month-title">Искусство — двенадцатый месяц календаря</div>
   <div class="month-subtitle">(21 ноября — 20 декабря по григорианскому календарю)</div>
 </div>
 
@@ -210,7 +210,7 @@ body {
       <p>Человек играет и поёт и когда ему очень хорошо, и когда ему очень плохо.
       «Из наслаждений жизни одной любви музыка уступает. Но и любовь — мелодия».</p>
     </div>
-    <div class="left-footer">Музыка · 30 дней</div>
+    <div class="left-footer">Искусство · 30 дней</div>
   </div>
 
   <div class="right-panel">
