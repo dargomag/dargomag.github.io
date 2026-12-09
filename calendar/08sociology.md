@@ -44,7 +44,7 @@ body {
 }
 
 .calendar-title {
-  font-size: 40px;
+  font-size: 30px;
   font-weight: 400;
   line-height: 1;
   color: var(--ink);
@@ -193,7 +193,8 @@ body {
 
 <div class="page-header">
   <div class="calendar-title">Календарь Дарго</div>
-  <div class="month-title">Социология — восьмой месяц календаря</div>
+  <div class="month-title">Социология</div>
+  <div class="month-subtitle">восьмой месяц календаря</div>
   <div class="month-subtitle">(23 июля — 21 августа по григорианскому календарю)</div>
 </div>
 
