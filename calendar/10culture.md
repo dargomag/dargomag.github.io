@@ -44,7 +44,7 @@ body {
 }
 
 .calendar-title {
-  font-size: 40px;
+  font-size: 30px;
   font-weight: 400;
   line-height: 1;
   color: var(--ink);
@@ -193,7 +193,8 @@ body {
 
 <div class="page-header">
   <div class="calendar-title">Календарь Дарго</div>
-  <div class="month-title">Культура — десятый месяц календаря</div>
+  <div class="month-title">Культура</div>
+  <div class="month-subtitle">десятый месяц календаря</div>
   <div class="month-subtitle">(21 сентября — 21 октября по григорианскому календарю)</div>
 </div>
 
