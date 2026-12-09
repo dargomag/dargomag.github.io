@@ -43,7 +43,7 @@ body {
 }
 
 .calendar-title {
-  font-size: 40px;
+  font-size: 30px;
   font-weight: 400;
   line-height: 1;
   color: var(--ink);
@@ -192,7 +192,8 @@ body {
 
 <div class="page-header">
   <div class="calendar-title">Календарь Дарго</div>
-  <div class="month-title">Химия — третий месяц календаря</div>
+  <div class="month-title">Химия</div>
+  <div class="month-subtitle">третий месяц календаря</div>
   <div class="month-subtitle">(21 февраля — 20 марта по григорианскому календарю)</div>
 </div>
 
