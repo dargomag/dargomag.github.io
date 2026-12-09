@@ -55,7 +55,7 @@ body {
 
 .calendar-title {
   font-size: 30px;
-  font-weight: 800;
+  font-weight: 400;
   line-height: 1;
   color: var(--ink);
   text-transform: uppercase;
