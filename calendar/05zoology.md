@@ -44,7 +44,7 @@ body {
 }
 
 .calendar-title {
-  font-size: 40px;
+  font-size: 30px;
   font-weight: 400;
   line-height: 1;
   color: var(--ink);
@@ -193,7 +193,8 @@ body {
 
 <div class="page-header">
   <div class="calendar-title">Календарь Дарго</div>
-  <div class="month-title">Зоология — пятый месяц календаря</div>
+  <div class="month-title">Зоология</div> 
+  <div class="month-subtitle">пятый месяц календаря</div>
   <div class="month-subtitle">(23 апреля — 22 мая по григорианскому календарю)</div>
 </div>
 
