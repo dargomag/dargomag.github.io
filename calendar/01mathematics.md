@@ -54,7 +54,7 @@ body {
 }
 
 .calendar-title {
-  font-size: 40px;
+  font-size: 30px;
   font-weight: 800;
   line-height: 1;
   color: var(--ink);
@@ -217,7 +217,8 @@ body {
 
 <div class="page-header">
   <div class="calendar-title">Календарь Дарго</div>
-  <div class="month-title">Математика — первый месяц календаря</div>
+  <div class="month-title">Математика</div>
+   <div class="month-subtitle">первый месяц календаря</div>
   <div class="month-subtitle">(22 декабря — 21 января по григорианскому календарю)</div>
 </div>
 
