@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Искусство — одиннадцатый месяц календаря Дарго"
+title: "Психология — одиннадцатый месяц календаря Дарго"
 ---
 
 <style>
@@ -188,12 +188,12 @@ body {
 <div class="nav">
   <a href="https://dargomag.github.io/calendar/culture.html">← Культура</a>
   <span class="nav-center"><a href="https://dargomag.github.io/calendar/">Календарь Дарго</a></span>
-  <a href="https://dargomag.github.io/calendar/music.html">Музыка →</a>
+  <a href="https://dargomag.github.io/calendar/music.html">Искусство →</a>
 </div>
 
 <div class="page-header">
   <div class="calendar-title">Календарь Дарго</div>
-  <div class="month-title">Искусство — одиннадцатый месяц календаря</div>
+  <div class="month-title">Психология — одиннадцатый месяц календаря</div>
   <div class="month-subtitle">(22 октября — 20 ноября по григорианскому календарю)</div>
 </div>
 
@@ -212,7 +212,7 @@ body {
       молитва с верой очень часто излечивают организм от болезни. Особенно тесная связь
       у психологии существует с неврологией и психиатрией.</p>
     </div>
-    <div class="left-footer">Искусство · 30 дней</div>
+    <div class="left-footer">Психология · 30 дней</div>
   </div>
 
   <div class="right-panel">
