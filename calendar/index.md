@@ -87,7 +87,7 @@ title: Календарь
 }
 
 .conv-field-group.f-day   { width: 48px; }
-.conv-field-group.f-month { width: 110px; }
+.conv-field-group.f-month { width: 122px; }
 .conv-field-group.f-year  { width: 72px; }
 .conv-field-group.f-era   { width: 56px; }
 
