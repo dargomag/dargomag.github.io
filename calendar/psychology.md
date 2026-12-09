@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Психология — восьмой месяц календаря Дарго"
+title: "Социология — восьмой месяц календаря Дарго"
 ---
 
 <style>
@@ -193,7 +193,7 @@ body {
 
 <div class="page-header">
   <div class="calendar-title">Календарь Дарго</div>
-  <div class="month-title">Психология — восьмой месяц календаря</div>
+  <div class="month-title">Социология — восьмой месяц календаря</div>
   <div class="month-subtitle">(23 июля — 21 августа по григорианскому календарю)</div>
 </div>
 
