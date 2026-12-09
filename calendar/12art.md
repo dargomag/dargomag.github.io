@@ -44,7 +44,7 @@ body {
 }
 
 .calendar-title {
-  font-size: 40px;
+  font-size: 30px;
   font-weight: 400;
   line-height: 1;
   color: var(--ink);
