@@ -179,7 +179,7 @@ body {
   .nav { padding: 14px 20px; }
   .page-header { padding: 24px 20px 18px; }
   .left-panel, .right-panel { padding: 24px 20px; }
-  .calendar-title { font-size: 28px; }
+  .calendar-title { font-size: 20px; }
   .month-title { font-size: 20px; }
   .d-new { font-size: 16px; }
 }
@@ -193,7 +193,8 @@ body {
 
 <div class="page-header">
   <div class="calendar-title">Календарь Дарго</div>
-  <div class="month-title">Искусство — двенадцатый месяц календаря</div>
+  <div class="month-title">Искусство</div>
+  <div class="month-subtitle">двенадцатый месяц календаря</div>
   <div class="month-subtitle">(21 ноября — 20 декабря по григорианскому календарю)</div>
 </div>
 
