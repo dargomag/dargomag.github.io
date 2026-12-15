@@ -60,4 +60,31 @@ title: Пророки
     <div class="card-caption">3. Андре-Мари Ампер</div>
   </div>
 
+<div class="card-item">
+    <a href="/prophets/04-boyle.png" target="_blank">
+      <img src="/prophets/04-boyle.png" alt="Роберт Бойль">
+    </a>
+    <div class="card-caption">4. Роберт Бойль</div>
+  </div>
+
+  <div class="card-item">
+    <a href="/prophets/05-mendeleev.png" target="_blank">
+      <img src="/prophets/05-mendeleev.png" alt="Дмитрий Менделеев">
+    </a>
+    <div class="card-caption">5. Дмитрий Менделеев</div>
+  </div>
+
+  <div class="card-item">
+    <a href="/prophets/06-galileo.png" target="_blank">
+      <img src="/prophets/06-galileo.png" alt="Галилео Галилей">
+    </a>
+    <div class="card-caption">6. Галилео Галилей</div>
+  </div>
+
+  <div class="card-item">
+    <a href="/prophets/07-einstein.png" target="_blank">
+      <img src="/prophets/07-einstein.png" alt="Альберт Эйнштейн">
+    </a>
+    <div class="card-caption">7. Альберт Эйнштейн</div>
+  </div>
 </div>
