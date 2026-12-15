@@ -36,22 +36,22 @@ title: Пророки
 <div class="cards-grid">
 
   <div class="card-item">
-    <a href="01-thales.jpg" target="_blank">
-      <img src="01-thales.jpg" alt="Фалес Милетский">
+    <a href="01-thales.pn" target="_blank">
+      <img src="01-thales.png" alt="Фалес Милетский">
     </a>
     <div class="card-caption">1. Фалес Милетский</div>
   </div>
 
   <div class="card-item">
-    <a href="02-newton.jpg" target="_blank">
-      <img src="02-newton.jpg" alt="Исаак Ньютон">
+    <a href="02-newton.png" target="_blank">
+      <img src="02-newton.png" alt="Исаак Ньютон">
     </a>
     <div class="card-caption">2. Исаак Ньютон</div>
   </div>
 
   <div class="card-item">
-    <a href="03-ampere.jpg" target="_blank">
-      <img src="03-ampere.jpg" alt="Андре-Мари Ампер">
+    <a href="03-ampere.png" target="_blank">
+      <img src="03-ampere.png" alt="Андре-Мари Ампер">
     </a>
     <div class="card-caption">3. Андре-Мари Ампер</div>
   </div>
