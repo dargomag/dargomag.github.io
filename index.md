@@ -13,6 +13,7 @@ title: Дарго
         <li><a href="paradigm"> Парадигма Дарго́</a></li>
         <li><a href="physics"> Божественная Физика</a></li>
         <li><a href="calendar"> Календарь</a></li>
+        <li><a href="cards"> Пророки</a></li>
         <li><a href="stones"> Камни</a></li>
  </ul>     
 
