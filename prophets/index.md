@@ -37,54 +37,41 @@ title: Пророки
 
 А эти ученые мужи "всего лишь" увидели повторяющиеся закономерности, сформулировали их и представили нам.
 
-<div class="cards-grid">
+<div class="cards-grid" id="gallery"></div>
 
-  <div class="card-item">
-    <a href="01-thales.pn" target="_blank">
-      <img src="01-thales.png" alt="Фалес Милетский">
-    </a>
-    <div class="card-caption">1. Фалес Милетский</div>
-  </div>
+<script>
+const list = [
+  ["01-thales.png", "1. Фалес Милетский"],
+  ["02-newton.png", "2. Исаак Ньютон"],
+  ["03-ampere.png", "3. Андре-Мари Ампер"],
+  ["04-boyle.png", "4. Роберт Бойль"],
+  ["05-mendeleev.png", "5. Дмитрий Менделеев"],
+  ["06-galileo.png", "6. Галилео Галилей"],
+  ["07-einstein.png", "7. Альберт Эйнштейн"],
+  ["08-pythagoras.png", "8. Пифагор Самосский"],
+  ["09-descartes.png", "9. Рене Декарт"],
+  ["10-euler.png", "10. Леонард Эйлер"],
+  ["11-planck.png", "11. Макс Планк"],
+  ["12-dalambert.png", "12. Жан Лерон Д’Аламбер"],
+  ["13-gauss.png", "13. Карл Фридрих Гаусс"],
+  ["14-maxwell.png", "14. Джеймс Клерк Максвелл"],
+  ["15-pascal.png", "15. Блез Паскаль"],
+  ["16-kelvin.png", "16. Лорд Кельвин"],
+  ["17-leibniz.png", "17. Готфрид Лейбниц"],
+  ["18-hooke.png", "18. Роберт Гук"],
+  ["19-dirac.png", "19. Поль Дирак"],
+  ["20-faraday.png", "20. Майкл Фарадей"]
+];
 
-  <div class="card-item">
-    <a href="02-newton.png" target="_blank">
-      <img src="02-newton.png" alt="Исаак Ньютон">
-    </a>
-    <div class="card-caption">2. Исаак Ньютон</div>
-  </div>
+const grid = document.getElementById("gallery");
+list.forEach(([file, title]) => {
+  grid.innerHTML += `
+    <div class="card-item">
+      <a href="/prophets/${file}" target="_blank">
+        <img src="/prophets/${file}" alt="${title}" loading="lazy">
+      </a>
+      <div class="card-caption">${title}</div>
+    </div>`;
+});
+</script>
 
-  <div class="card-item">
-    <a href="03-ampere.png" target="_blank">
-      <img src="03-ampere.png" alt="Андре-Мари Ампер">
-    </a>
-    <div class="card-caption">3. Андре-Мари Ампер</div>
-  </div>
-
-<div class="card-item">
-    <a href="/prophets/04-boyle.png" target="_blank">
-      <img src="/prophets/04-boyle.png" alt="Роберт Бойль">
-    </a>
-    <div class="card-caption">4. Роберт Бойль</div>
-  </div>
-
-  <div class="card-item">
-    <a href="/prophets/05-mendeleev.png" target="_blank">
-      <img src="/prophets/05-mendeleev.png" alt="Дмитрий Менделеев">
-    </a>
-    <div class="card-caption">5. Дмитрий Менделеев</div>
-  </div>
-
-  <div class="card-item">
-    <a href="/prophets/06-galileo.png" target="_blank">
-      <img src="/prophets/06-galileo.png" alt="Галилео Галилей">
-    </a>
-    <div class="card-caption">6. Галилео Галилей</div>
-  </div>
-
-  <div class="card-item">
-    <a href="/prophets/07-einstein.png" target="_blank">
-      <img src="/prophets/07-einstein.png" alt="Альберт Эйнштейн">
-    </a>
-    <div class="card-caption">7. Альберт Эйнштейн</div>
-  </div>
-</div>
