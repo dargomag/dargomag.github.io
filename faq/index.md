@@ -51,3 +51,8 @@ permalink: /faq/
 **Первоисточник:** [Путь Дарго](https://dargomag.github.io/)
 
 **Автор:** Багомедов Дарго Магомед.
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ваш вопрос","acceptedAnswer":{"@type":"Answer","text":"Ваш ответ"}}]}
+</script>
+
