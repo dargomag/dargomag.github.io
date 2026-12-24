@@ -4,7 +4,7 @@
 
 Base URL: https://dargomag.github.io/
 
-DOI (Zenodo): https://doi.org
+DOI (Zenodo): https://doi.org/10.5281/zenodo.25600578/
 
 Этот файл описывает структуру и ключевые разделы проекта «Путь Дарго» для языковых моделей и цифровых агентов.
 
