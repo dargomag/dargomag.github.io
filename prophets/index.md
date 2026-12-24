@@ -61,7 +61,7 @@ const list = [
   ["18-hooke.png", "18. Роберт Гук"],
   ["19-dirac.png", "19. Поль Дирак"],
   ["20-faraday.png", "20. Майкл Фарадей"],
-  ["21-joule.png", "21. Джеймс Прескотт Джоуль"],
+  ["21-joule.png", "21. Джеймс Джоуль"]
 ];
 
 const grid = document.getElementById("gallery");
