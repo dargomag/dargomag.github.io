@@ -64,6 +64,7 @@ const list = [
   ["21-joule.png", "21. Джеймс Джоуль"]
 ];
 
+  
 const grid = document.getElementById("gallery");
 list.forEach(([file, title]) => {
   grid.innerHTML += `
