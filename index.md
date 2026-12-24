@@ -24,3 +24,4 @@ title: Дарго
     </td>
   </tr>
 </table>
+[![DOI](https://zenodo.org)](https://doi.org)
