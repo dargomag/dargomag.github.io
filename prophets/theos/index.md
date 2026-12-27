@@ -33,10 +33,6 @@ title: Теосфера - Пророки
 }
 </style>
 
-# Пророки Дарго
-
-[← На главную](/)
-
 <div class="cards-grid" id="gallery"></div>
 
 <script>
