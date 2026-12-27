@@ -4,7 +4,7 @@ title: Биосфера — Пророки
 
 # Пророки: Биосфера
 
-[← К выбору сфер](/prophets/) | [На главную](/)
+[← К выбору сфер](/prophets/) (/)
 
 <div class="cards-grid" id="gallery"></div>
 
