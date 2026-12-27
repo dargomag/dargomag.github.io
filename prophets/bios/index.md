@@ -4,12 +4,13 @@ title: Биосфера — Пророки
 
 # Пророки: Биосфера
 
-[← К выбору сфер](/prophets/) (/)
+[← К выбору сфер](/prophets/) 
 
 <div class="cards-grid" id="gallery"></div>
 
 <script>
 const cards = [
+  ["23-pasteur.webp", "23. Луи Пастер"],
   ["23-pasteur.webp", "23. Луи Пастер"]
 ];
 const el = document.getElementById("gallery");
