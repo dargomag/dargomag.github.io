@@ -9,7 +9,9 @@ title: Биосфера — Пророки
 <div class="cards-grid" id="gallery"></div>
 
 <script>
-const cards = [["23-pasteur.webp", "23. Луи Пастер"]];
+const cards = [
+  ["23-pasteur.webp", "23. Луи Пастер"]
+];
 const el = document.getElementById("gallery");
 cards.forEach(([f, t]) => {
   const path = "/prophets/bios/" + f.replace(/\.png$/i, ".webp");
