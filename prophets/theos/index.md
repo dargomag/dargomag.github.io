@@ -4,12 +4,12 @@ title: Теосфера - Пророки
 
 # Пророки: Теосфера
 
-[← К выбору сфер](/prophets/) | [На главную](/)
+[← К выбору сфер](/prophets/) (/)
 
-<div id="grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;margin-top:20px;"></div>
+<div class="cards-grid" id="gallery"></div>
 
 <script>
-const list = [
+const cards = [
   ["01-thales.webp", "1. Фалес Милетский"],
   ["02-newton.webp", "2. Исаак Ньютон"],
   ["03-ampere.webp", "3. Андре-Мари Ампер"],
@@ -34,10 +34,10 @@ const list = [
   ["22-kepler.webp", "22. Иоганн Кеплер"]
 ];
 
-const box = document.getElementById("gallery");
-list.forEach(([img, caption]) => {
-  const src = "/prophets/theos/" + img.replace(/\.png$/i, ".webp");
-  box.innerHTML += `<div class="card-item"><a href="${src}" target="_blank"><img src="${src}" alt="${caption}" loading="lazy"></a><div class="card-caption">${caption}</div></div>`;
+const el = document.getElementById("gallery");
+cards.forEach(([f, t]) => {
+  const path = "/prophets/bios/" + f.replace(/\.png$/i, ".webp");
+  el.innerHTML += `<div class="card-item"><a href="${path}" target="_blank"><img src="${path}" alt="${t}" loading="lazy"></a><div class="card-caption">${t}</div></div>`;
 });
 </script>
 
