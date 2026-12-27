@@ -6,6 +6,8 @@ title: Теосфера - Пророки
 
 [← К выбору сфер](/prophets/) | [На главную](/)
 
+<div class="cards-grid" id="gallery"></div>
+
 <style>
 .cards-grid {
   display: grid;
@@ -64,7 +66,6 @@ const list = [
   
 <div class="cards-grid" id="gallery"></div>
 
-<script>
 const box = document.getElementById("gallery");
 list.forEach(([img, caption]) => {
   const src = "/prophets/theos/" + img.replace(/\.png$/i, ".webp");
