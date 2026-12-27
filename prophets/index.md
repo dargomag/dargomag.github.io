@@ -9,10 +9,15 @@ title: Пророки
 
 А эти ученые мужи "всего лишь" увидели повторяющиеся закономерности, сформулировали их и представили нам.
 
-Теосфера
+<style>
+.spheres { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-top: 24px; }
+.sphere-btn { display: block; padding: 18px; border: 1px solid #d4af37; border-radius: 8px; background: #fdfbf7; text-align: center; text-decoration: none; font-weight: bold; color: inherit; }
+</style>
 
-Биосфера
+<div class="spheres">
+  <a class="sphere-btn" href="/prophets/theos/">Теосфера</a>
+  <a class="sphere-btn" href="/prophets/bios/">Биосфера</a>
+  <a class="sphere-btn" href="/prophets/noos/">Ноосфера</a>
+  <a class="sphere-btn" href="/prophets/psychos/">Психосфера</a>
+</div>
 
-Ноосфера
-
-Психосфера
