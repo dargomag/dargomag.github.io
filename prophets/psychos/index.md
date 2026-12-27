@@ -10,8 +10,8 @@ title: Психосфера — Пророки
 
 <script>
 const cards = [
-  ["23-pasteur.webp", "23. Луи Пастер"],
-  ["23-pasteur.webp", "23. Луи Пастер"]
+  ["24-aristotle.webp", "Аристотель Стагирит"],
+  ["23-pasteur.webp", "Луи Пастер"]
 ];
 const el = document.getElementById("gallery");
 cards.forEach(([f, t]) => {
