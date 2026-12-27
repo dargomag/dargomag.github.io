@@ -10,8 +10,8 @@ title: Биосфера — Пророки
 
 <script>
 const cards = [
-  ["23-pasteur.webp", "23. Луи Пастер"],
-  ["23-pasteur.webp", "23. Луи Пастер"]
+  ["23-pasteur.webp", "Луи Пастер"],
+  ["25-linnaeus.webp", "Карл Линней"]
 ];
 const el = document.getElementById("gallery");
 cards.forEach(([f, t]) => {
