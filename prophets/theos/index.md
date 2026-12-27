@@ -40,5 +40,3 @@ cards.forEach(([f, t]) => {
   el.innerHTML += `<div class="card-item"><a href="${path}" target="_blank"><img src="${path}" alt="${t}" loading="lazy"></a><div class="card-caption">${t}</div></div>`;
 });
 </script>
-
-
