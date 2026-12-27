@@ -15,9 +15,9 @@ title: Пророки
 </style>
 
 <div class="spheres">
-  <a class="sphere-btn" href="/prophets/theos/">Теосфера</a>  </b>  
-  <a class="sphere-btn" href="/prophets/bios/">Биосфера</a>  </b>  
-  <a class="sphere-btn" href="/prophets/noos/">Ноосфера</a>  </b>  
+  <a class="sphere-btn" href="/prophets/theos/">Теосфера</a> 
+  <a class="sphere-btn" href="/prophets/bios/">Биосфера</a> 
+  <a class="sphere-btn" href="/prophets/noos/">Ноосфера</a>  
   <a class="sphere-btn" href="/prophets/psychos/">Психосфера</a>
 </div>
 
