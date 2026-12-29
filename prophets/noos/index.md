@@ -10,8 +10,9 @@ title: Ноосфера — Пророки
 
 <script>
 const cards = [
-  ["23-pasteur.webp", "23. Луи Пастер"],
-  ["23-pasteur.webp", "23. Луи Пастер"]
+  ["28-edhi.webp", "Абдул Саттар Эдхи"],
+  ["29-mozart.webp", "Вольфганг Амадей Моцарт"],
+  ["30-bach.webp", "Иоганн Себастьян Бах"]
 ];
 const el = document.getElementById("gallery");
 cards.forEach(([f, t]) => {
