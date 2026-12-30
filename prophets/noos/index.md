@@ -8,6 +8,22 @@ title: Ноосфера — Пророки
 
 <div class="cards-grid" id="gallery"></div>
 
+<style>
+@media (min-width: 900px) {
+  #gallery.cards-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 250px));
+    justify-content: center;
+    gap: 24px;
+  }
+
+  #gallery .card-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+</style>
+
 <script>
 const cards = [
   ["31-moses.webp", "Моисей"],
