@@ -10,7 +10,7 @@ title: Ноосфера — Пророки
 
 <script>
 const cards = [
-  ["31-edhi.webp", "Моисей"],
+  ["31-moses.webp", "Моисей"],
   ["32-confucius.webp", "Конфуций"],
   ["33-buddha.webp", "Будда"]
   ["34-jesus.webp", "Иисус"],
