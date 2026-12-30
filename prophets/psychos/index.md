@@ -11,7 +11,7 @@ title: Психосфера — Пророки
 <script>
 const cards = [
   ["24-aristotle.webp", "Аристотель Стагирит"],
-  ["23-pasteur.webp", "Луи Пастер"]
+  ["39-avicenna.webp", "Авиценна (Абу Али ибн Сина)"]
 ];
 const el = document.getElementById("gallery");
 cards.forEach(([f, t]) => {
