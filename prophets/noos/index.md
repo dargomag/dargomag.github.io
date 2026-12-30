@@ -10,10 +10,18 @@ title: Ноосфера — Пророки
 
 <script>
 const cards = [
-  ["28-edhi.webp", "Абдул Саттар Эдхи"],
+  ["31-edhi.webp", "Моисей"],
+  ["32-confucius.webp", "Конфуций"],
+  ["33-buddh.webp", "Будда"]
+  ["34-jesus.webp", "Иисус"],
+  ["35-muhammed.webp", "Мухаммед"],
+  ["36-durkheim.webp", "Эмиль Дюркгейм"],
+  ["37-ibn_khaldun.webp", "Ибн Хальдун"],
+  ["38-guido_darezzo.webp", "Гвидо д`Ареццо"],
   ["29-mozart.webp", "Вольфганг Амадей Моцарт"],
   ["30-bach.webp", "Иоганн Себастьян Бах"]
-];
+  ["28-edhi.webp", "Абдул Саттар Эдхи"]
+  ];
 const el = document.getElementById("gallery");
 cards.forEach(([f, t]) => {
   const path = "/prophets/noos/" + f.replace(/\.png$/i, ".webp");
