@@ -25,9 +25,7 @@ const cards = [
   
 const el = document.getElementById("gallery");
 cards.forEach(([f, t]) => {
-  const path = "/prophets/theos/" + f.replace(/\.png$/i, ".webp");
+  const path = "/prophets/noos/" + f.replace(/\.png$/i, ".webp");
   el.innerHTML += `<div class="card-item"><a href="${path}" target="_blank"><img src="${path}" alt="${t}" loading="lazy"></a><div class="card-caption">${t}</div></div>`;
 });
 </script>
-
-
