@@ -6,7 +6,7 @@ title: Ноосфера — Пророки
 
 [← К выбору сфер](/prophets/) 
 
-<div id="gallery" style="display:grid; grid-template-columns:repeat(auto-fit, 250px); justify-content:center; gap:24px;"></div>
+<div id="gallery" style="display:grid; grid-template-columns:repeat(auto-fit, 500px); justify-content:center; gap:24px;"></div>
 
 <script>
 const cards = [
@@ -25,7 +25,7 @@ const cards = [
 const el = document.getElementById("gallery");
 cards.forEach(([f, t]) => {
   const path = "/prophets/noos/" + f.replace(/\.png$/i, ".webp");
-el.innerHTML += `<div class="card-item" style="width:250px; max-width:100%;"><a href="${path}" target="_blank"><img src="${path}" alt="${t}" loading="lazy" style="display:block;width:100%;height:auto;"></a><div class="card-caption">${t}</div></div>`;
+el.innerHTML += `<div class="card-item" style="width:500px; max-width:100%;"><a href="${path}" target="_blank"><img src="${path}" alt="${t}" loading="lazy" style="display:block;width:100%;height:auto;"></a><div class="card-caption">${t}</div></div>`;
 });
 </script>
 
