@@ -14,7 +14,7 @@ const cards = [
   ["32-confucius.webp", "Конфуций"],
   ["33-buddha.webp", "Будда"]
   ["34-jesus.webp", "Иисус"],
-  ["35-muhammed.webp", "Мухаммед"],
+  ["35-muhammad.webp", "Мухаммед"],
   ["36-durkheim.webp", "Эмиль Дюркгейм"],
   ["37-ibn_khaldun.webp", "Ибн Хальдун"],
   ["38-guido_darezzo.webp", "Гвидо д`Ареццо"],
