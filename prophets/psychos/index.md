@@ -6,7 +6,7 @@ title: Психосфера — Пророки
 
 [← К выбору сфер](/prophets/) 
 
-<div class="cards-grid" id="gallery"></div>
+<div id="gallery" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;margin-top:20px;"></div>
 
 <script>
 const cards = [
